@@ -1,0 +1,12 @@
+#--- Sample Phone Numbers File ---
+# Place this file at: /storage/emulated/0/Documents/phone_numbers.txt
+# Supported formats:
+# - 1234567890
+# - +1-234-567-8900
+# - +1 (234) 567-8900
+
++1-123-456-7890
++1-234-567-8901
++1-345-678-9012
++1-456-789-0123
++1-567-890-1234
